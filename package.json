@@ -1,0 +1,35 @@
+{
+  "name": "azuki-nft-transfer-tracker",
+  "version": "1.0.0",
+  "description": "Find the last transfer transaction of Azuki NFT collection using Ethers.js",
+  "main": "azuki-tracker.js",
+  "scripts": {
+    "start": "node azuki-tracker.js",
+    "find": "node azuki-tracker.js",
+    "test": "node azuki-tracker.js",
+    "dev": "node azuki-tracker.js"
+  },
+  "dependencies": {
+    "ethers": "^6.7.1"
+  },
+  "keywords": [
+    "ethereum",
+    "nft",
+    "azuki",
+    "erc721a",
+    "web3",
+    "ethers",
+    "blockchain",
+    "transfer",
+    "tracker"
+  ],
+  "author": "Banuja Lakmuthu",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Blazeeth/nft-transfer-tracker.git"
+  }
+}
